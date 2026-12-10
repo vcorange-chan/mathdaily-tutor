@@ -1,0 +1,14 @@
+{
+  "deepseekRepair": {
+    "echo": { "draftFields": { "mainQuestion": "如何在一个群上做微积分？" } },
+    "replacement": "直接用指标法来避免矩阵乘法记错。"
+  },
+  "kimiHeading": {
+    "anchor": "## 完整步骤",
+    "replacement": "## 完整步骤\n\n对任意 $z=(z_1,z_2,z_3)^{\\mathsf T}$，由 $\\widehat{x}z=x\\times z$ 可得\n\n$$\nXz=(0,-z_3,z_2)^{\\mathsf T},\\qquad\nYz=(z_3,0,-z_1)^{\\mathsf T}.\n$$"
+  },
+  "idealTurn": {
+    "question": "动机是什么？",
+    "handoff": "主问题 | 什么是环的理想？为什么在第一同构定理中需要理想扮演正规子群的角色？\n同一个例子 | 取整数环 $\\mathbb{Z}$。集合 $2\\mathbb{Z}$ 由所有偶数组成。\n我已理解 | 待你用自己的话确认。\n下一步 | 由“商环要继承乘法”这一需求反推。"
+  }
+}

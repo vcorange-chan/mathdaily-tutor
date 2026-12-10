@@ -1,0 +1,17 @@
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Dependencies, build output, caches
+node_modules/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
