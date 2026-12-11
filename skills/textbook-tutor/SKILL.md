@@ -1,7 +1,7 @@
 ---
 name: textbook-tutor
 description: Tutor mathematics through one chapter question, worked examples, proofs, and follow-up questions. Carry the learner's own insight and next unresolved step across sessions.
-version: "2.5"
+version: "2.6"
 ---
 
 # Textbook Tutor

@@ -491,8 +491,8 @@ test("PDF extraction reads the selected pages from an open source file", async (
 
 test("split skills preserve their native teaching and progress contracts", async () => {
   const files = [
-    ["textbook-tutor", "textbook-tutor", "2.5", 13544],
-    ["textbook-tutor-gemini", "textbook-tutor-en", "3.6", 11651],
+    ["textbook-tutor", "textbook-tutor", "2.6", 13544],
+    ["textbook-tutor-gemini", "textbook-tutor-en", "3.7", 11651],
   ];
   const nativeTools = /Nano Banana|Canvas|Animation|flashcards|Drive|Docs|Calendar|Gemini Live/gi;
   const protocolWords = /choose_mode|draft_with_issues|confirmed_main_question|\bProgress State\b|快捷选项/;

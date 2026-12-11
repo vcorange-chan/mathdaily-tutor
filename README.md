@@ -1,6 +1,6 @@
 # mathdaily-tutor
 
-Tools for tutoring mathematics with an AI model: two teaching skills and a lesson-preparation tool that drafts a lesson with one model, reviews it with another, checks the formulas by rendering them with KaTeX, and hands back a lesson plus a four-line handoff for the next session.
+Tools for tutoring mathematics with an AI model: two teaching skills, one multi-model editor skill, and a lesson-preparation tool that drafts a lesson with one model, reviews it with another, checks the formulas by rendering them with KaTeX, and hands back a lesson plus a four-line handoff for the next session.
 
 This repository contains no personal study records and no course material. Everything under `examples/` and `plugins/mathdaily-tutor/test/fixtures/` is synthetic.
 
@@ -8,8 +8,9 @@ This repository contains no personal study records and no course material. Every
 
 | Path | What it is |
 | --- | --- |
-| [`skills/textbook-tutor/`](skills/textbook-tutor/SKILL.md) | General, text-only tutoring skill for any chat AI. `SKILL.md` holds the protocol and progress state; `TEACHING.md` holds the teaching method. |
+| [`skills/textbook-tutor/`](skills/textbook-tutor/SKILL.md) | General tutoring skill for any chat AI. `SKILL.md` holds the protocol and progress state; `TEACHING.md` holds the teaching method. |
 | [`skills/textbook-tutor-gemini/`](skills/textbook-tutor-gemini/SKILL.md) | The same skill adapted for Gemini (multimodal, Canvas). |
+| [`skills/multi-model-dialogue-editor/`](skills/multi-model-dialogue-editor/SKILL.md) | Skill for the chief editor that merges several models' draft replies to one tutoring question into a single final reply. |
 | [`plugins/mathdaily-tutor/`](plugins/mathdaily-tutor/README.md) | The lesson runner, with a Pi / Oh My Pi terminal extension and an MCP server exposing the `prepare_lesson` tool. |
 | [`plugins/mathdaily-tutor/test/`](plugins/mathdaily-tutor/test) | Test suite and synthetic fixtures. |
 | [`examples/`](examples) | A small synthetic Markdown note and PDF to try `--source` with. |
@@ -27,7 +28,7 @@ npm test
 
 ### Use the skills
 
-Paste `skills/textbook-tutor/SKILL.md` (and `TEACHING.md`, which it links to) into your AI's instructions or skill folder. For Gemini, use `skills/textbook-tutor-gemini/` instead. See [`skills/README.md`](skills/README.md).
+Paste `skills/textbook-tutor/SKILL.md` (and `TEACHING.md`, which it links to) into your AI's instructions or skill folder. For Gemini, use `skills/textbook-tutor-gemini/` instead. When several models draft and one editor combines their replies, give the editor `skills/multi-model-dialogue-editor/`. See [`skills/README.md`](skills/README.md).
 
 ### Use the MCP tool
 
